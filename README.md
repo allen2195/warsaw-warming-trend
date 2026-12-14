@@ -21,6 +21,17 @@ This is a time series trend and seasonality exercise. The same thinking (trend, 
 
 ![Winter vs summer mean temperature](charts/winter_vs_summer.png)
 
+## Who this is for and what to do with it
+
+Stakeholder question: a city planner, energy planner or retailer in Warsaw asks, are summers and winters actually getting warmer, and should we plan for hotter summers?
+
+Recommendation:
+- Plan for hotter summers first. Summer warming is the clearest signal at +0.74 °C per decade, so cooling demand, heat planning and summer stock should assume summers about 2.75 °C warmer than in the 1980s, not the old average.
+- Do not plan winter on the trend alone. Winters are warmer on average, but year to year variation is large, so keep flexible capacity for cold winters instead of cutting it.
+- Use the 5-year rolling mean, not single years, for planning assumptions. One warm or cold year is weather, the rolling mean is the planning signal.
+- The same trend plus seasonality split applies directly to demand forecasting: separate the long-term trend from the seasonal pattern before setting a forecast.
+
+
 ## Data
 
 - Source: Open-Meteo Historical Weather API, ERA5 reanalysis. Free, no key needed.
